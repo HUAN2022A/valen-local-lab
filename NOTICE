@@ -1,0 +1,6 @@
+valen-local-lab
+Copyright 2026 Huan
+
+This project includes local tooling and benchmark exploration wrappers built around
+upstream Valen (https://github.com/Liuziyu77/Valen), licensed under the Apache License, Version 2.0.
+Models (Valen-0.8B) and datasets (VisualDecisionBench) remain subject to their respective upstream terms.
